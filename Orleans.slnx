@@ -50,6 +50,7 @@
     <Project Path="src/Orleans.Server/Orleans.Server.csproj" />
     <Project Path="src/Orleans.Streaming/Orleans.Streaming.csproj" />
     <Project Path="src/Orleans.TestingHost/Orleans.TestingHost.csproj" />
+    <Project Path="src/Orleans.TestingHost.HostBuilder/Orleans.TestingHost.HostBuilder.csproj" />
     <Project Path="src/Serializers/Orleans.Serialization.Protobuf/Orleans.Serialization.Protobuf.csproj" />
   </Folder>
   <Folder Name="/src/Dashboard/">
@@ -111,6 +112,7 @@
     <Project Path="test/Analyzers.Tests/Analyzers.Tests.csproj" />
     <Project Path="test/DefaultCluster.Tests/DefaultCluster.Tests.csproj" />
     <Project Path="test/DependencyInjection.Tests/DependencyInjection.Tests.csproj" />
+    <Project Path="test/HostBuilderTestCluster.Tests/HostBuilderTestCluster.Tests.csproj" />
     <Project Path="test/NonSilo.Tests/NonSilo.Tests.csproj" />
     <Project Path="test/Orleans.CodeGenerator.Tests/Orleans.CodeGenerator.Tests.csproj" />
     <Project Path="test/Orleans.Connections.Security.Tests/Orleans.Connections.Security.Tests.csproj" />
